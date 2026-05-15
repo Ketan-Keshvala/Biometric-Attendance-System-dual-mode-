@@ -1,0 +1,19 @@
+# requirements.txt — Face Attendance Server (DeepFace edition)
+# Install:  pip install -r requirements.txt
+# No dlib / CMake / C++ compiler required.
+
+# Core face recognition — no dlib needed!
+deepface>=0.0.93
+tf-keras          # required by newer deepface versions on TF 2.16+
+
+# Camera + image display
+opencv-python>=4.9.0
+
+# HTTP server
+flask>=3.0.0
+
+# HTTP client (Google Sheet posting)
+requests>=2.31.0
+
+# Numpy
+numpy>=1.24.0
